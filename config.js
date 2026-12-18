@@ -1,0 +1,4 @@
+window.TODO_CONFIG = {
+  supabaseUrl: 'https://tigyohbynzdcacmdqqoa.supabase.co',
+  supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRpZ3lvaGJ5bnpkY2FjbWRxcW9hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI4NDI5MjcsImV4cCI6MjEwODQxODkyN30.wBdIJim2Qy1uZRH6zjWLQ_OhDSJOK7Tp4WytSvamlzU'
+};
